@@ -12,4 +12,4 @@
 <p align="center">中央寄せ</p>
 <p align="right">右寄せ</p>
 
-![test_icon](https://github.com/omochi-gemma/ThiefGame/blob/main/ThiefGame_Resourcepack_ver2.1/assets/minecraft/textures/item/test.png)
+![test_icon](https://github.com/omochi-gemma/ThiefGame/blob/main/ThiefGame_Resourcepack_ver2.1.1/assets/minecraft/textures/item/test.png)
