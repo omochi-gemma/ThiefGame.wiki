@@ -3,7 +3,7 @@
 <u>下線付きテキスト</u>
 
 <details>
-<summary>クリックして展開</summary>
+<summary># クリックして展開</summary>
 
 ここに内容
 
